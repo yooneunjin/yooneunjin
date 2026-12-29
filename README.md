@@ -15,6 +15,14 @@
 
 [평가 코드](https://github.com/yooneunjin/korean-llm-evaluation/blob/main/scripts/compare_thresholds.py)　/　[점수별 집계](https://github.com/yooneunjin/korean-llm-evaluation/blob/main/results/score_counts.csv)
 
+**[DirectMultiStep 논문 재현 · 다단계 역합성 경로 예측](https://github.com/yooneunjin/directmultistep-setup)**　·　동국대학교 개별연구, 2025년 2학기
+
+목표 화합물만 알려 줄 때와 출발물질이나 합성 단계 수까지 알려 줄 때, 모델이 예측하는 경로는 어떻게 달라질까? 이 질문을 바탕으로 Batista Lab의 공개 코드를 활용해 KISTI GPU 클러스터에서 모델을 직접 학습하고 경로 예측 실험을 재현했습니다.
+
+학습한 모델을 추론 코드에서 불러올 수 없어 Lightning 체크포인트에서 가중치를 추출하고 변수명 접두사를 정리했습니다. 이후 Explorer·Flash·Flex의 최상위 예측을 참조 경로와 대조하고, 각 모델이 제시한 대안 경로도 비교했습니다.
+
+[재현 과정과 결과](https://github.com/yooneunjin/directmultistep-setup#readme)　/　[원 논문](https://arxiv.org/abs/2405.13983)
+
 **[한국어 댓글에서 공격 대상 찾기](https://github.com/yooneunjin/kold-qlora)**　·　개인 프로젝트
 
 KOLD 데이터로 Qwen, Gemma, EXAONE을 미세조정했습니다. 표적이 없는 댓글 252건 가운데 105건을 세 모델 모두 집단 공격으로 분류했습니다. 댓글과 함께 넣은 제목을 가리면 이 판단이 달라질지 궁금합니다.
@@ -34,7 +42,3 @@ KOLD 데이터로 Qwen, Gemma, EXAONE을 미세조정했습니다. 표적이 없
 무작위 알림이 오면 사진으로 활동을 인증하고, 한 달간의 기록을 달력에서 돌아보는 Android 앱입니다. 팀에서 기획과 화면 디자인을 맡고, 그룹 생성과 활동 기록 조회에 필요한 API를 구현했습니다.
 
 [Android 앱](https://github.com/CSID-DGU/2024-02-CSC4004-2-1-PeopleOfDev/tree/main/MomentUp)　/　[캘린더와 알림 관련 작업](https://github.com/CSID-DGU/2024-02-CSC4004-2-1-PeopleOfDev/commit/f9b9284359db2752ba595825bc62e3024e01f059)
-
-### Study notes
-
-[DirectMultiStep 실행 환경 기록](https://github.com/yooneunjin/directmultistep-setup)　·　개별연구에서 Batista Lab이 공개한 다단계 역합성 예측 코드를 받아 실행 환경을 구성했습니다.
