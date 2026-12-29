@@ -29,6 +29,14 @@ KOLD 데이터로 Qwen, Gemma, EXAONE을 미세조정했습니다. 표적이 없
 
 [후보 선택 코드](https://github.com/kevin7633/nlp_finalproject_group8/commit/5c541fabce8eb902600e6fdb583ba43c9202f4ae)　/　[평가 코드](https://github.com/kevin7633/nlp_finalproject_group8/commit/062758823135cee2960827edef16c2b3e190f72f)
 
+### Software project
+
+**[MomentUP](https://github.com/CSID-DGU/2024-02-CSC4004-2-1-PeopleOfDev)**　·　동국대학교 공개SW프로젝트 02
+
+무작위 알림이 오면 사진으로 활동을 인증하고, 한 달간의 기록을 달력에서 돌아보는 Android 앱입니다. 팀에서 기획과 화면 디자인을 맡고, 그룹 생성과 활동 기록 조회에 필요한 API를 구현했습니다.
+
+[Android 앱](https://github.com/CSID-DGU/2024-02-CSC4004-2-1-PeopleOfDev/tree/main/MomentUp)　/　[캘린더와 알림 관련 작업](https://github.com/CSID-DGU/2024-02-CSC4004-2-1-PeopleOfDev/commit/f9b9284359db2752ba595825bc62e3024e01f059)
+
 ### Study notes
 
 [DirectMultiStep 실행 환경 기록](https://github.com/yooneunjin/directmultistep-setup)　·　개별연구에서 Batista Lab이 공개한 다단계 역합성 예측 코드를 받아 실행 환경을 구성했습니다.
