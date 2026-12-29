@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.ipynb_checkpoints/
+*.xlsx
+*.pt
+*.ckpt
+*.safetensors
+*.log
+.DS_Store
+.vscode/
+.idea/
+outputs/
+runs/
+/data/
+*.zip
